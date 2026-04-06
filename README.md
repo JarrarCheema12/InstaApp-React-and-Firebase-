@@ -1,4 +1,4 @@
-# Instagram Clone App
+# InstaApp
 
 Inspired by Instagram, this app built with **React** and **Firebase**, implementing features like user authentication, posts, stories, friends, chats, and real-time updates.
 
