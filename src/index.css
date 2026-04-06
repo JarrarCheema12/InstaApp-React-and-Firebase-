@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+html, body, #root {
+    width: 100%;
+    height: 100%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-image: url("/images.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
