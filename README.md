@@ -104,3 +104,9 @@ npm run dev
 ```
 
 ---
+
+## Database Design
+---
+![ERD Diagram](frontend/public/erd.png)
+
+---
